@@ -1,6 +1,6 @@
 # 🚀 To-Do List
 
-A simple web application for managing personal to-do lists. It features a user authentication system, ensuring that each to-do list is private and accessible only by its owner.
+To-Do List is a simple web application for managing and tracking personal task lists. It includes a user authentication system, keeping every task list private and secure, accessible only to its owner.
 
 ## ✨ Key Features
 
