@@ -12,7 +12,7 @@
     "url": "git+https://github.com/fandipres/todo-backend.git"
   },
   "author": "Fandi Presly Simamora",
-  "license": "ISC",
+  "license": "MIT",
   "bugs": {
     "url": "https://github.com/fandipres/todo-backend/issues"
   },
