@@ -1,8 +1,8 @@
-# 🚀 To-Do List
+# To-Do List
 
 To-Do List is a simple web application for managing and tracking personal task lists. It includes a user authentication system, keeping every task list private and secure, accessible only to its owner.
 
-## ✨ Key Features
+## Features
 
 * **User Authentication:** Secure registration and login system using JWT.
 * **Task Management (CRUD):** Easily add, view, and delete tasks.
@@ -10,16 +10,15 @@ To-Do List is a simple web application for managing and tracking personal task l
 * **Private Tasks:** Each user can only view and manage their own to-do list.
 * **Interactive UI:** A clean interface with modals for adding tasks and confirming deletions, plus hover effects on buttons for an enhanced user experience.
 
-## 💻 Application Preview
+## Preview
 
 ![Login Page](./previews/login-page.png)
 *Login page.*
+
 ![Home Page](./previews/home-page.png)
 *Home page.*
 
-## 🛠️ Tech Stack
-
-The main technologies used in this project include:
+## Tech Stack
 
 * **Frontend:**
     * Axios (HTTP Client)
@@ -36,7 +35,7 @@ The main technologies used in this project include:
     * Bcrypt (Password Hashing)
     * JWT (Authentication)
 
-## ⚙️ Installation & Setup
+## Getting Started
 
 Follow these steps to get the project running on your local machine:
 
@@ -70,11 +69,12 @@ Follow these steps to get the project running on your local machine:
 
 6.  Open your browser and navigate to `http://localhost:8080` (or the port specified by Vite).
 
-## 🔗 Links
+## Links
 
-* **Live Demo:** [Not deployed yet]
 * **Repository:** [github.com/fandipres/to-do-list](https://github.com/fandipres/to-do-list)
 
-## 📄 License
+## License
 
 This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
+
+Part of [Presly Studio](https://www.fandipres.my.id).

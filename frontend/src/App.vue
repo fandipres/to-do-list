@@ -8,6 +8,8 @@
     <main class="main-content">
       <router-view></router-view>
     </main>
+
+    <footer>Bagian dari <a href="https://www.fandipres.my.id" target="_blank" rel="noopener">Presly Studio</a></footer>
   </div>
 </template>
 
@@ -99,5 +101,15 @@ nav button:active {
 
 .main-content {
   padding-top: 20px;
+}
+
+footer {
+  padding: 24px;
+  text-align: center;
+  font-size: 14px;
+  color: #5c6670;
+}
+footer a {
+  color: inherit;
 }
 </style>
